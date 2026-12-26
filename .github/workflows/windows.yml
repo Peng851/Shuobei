@@ -10,7 +10,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Build and run local checks
-        shell: powershell
+        shell: pwsh
         run: |
           .\build.ps1
           .\源码\验证\运行验证.ps1 -Daily
